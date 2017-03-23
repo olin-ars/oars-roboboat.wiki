@@ -9,7 +9,7 @@ In order to run OARS code, you need the following things setup on your computer:
 3. A properly-configured [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
     * test by running `echo $ROS_PACKAGE_PATH` in a terminal. 
 The result should include */home/yourname/catkin_ws/src*
-    * If this fails, go to [Appendix A](#heading=h.tidqmhyc9aef) to debug and fix it.
+    * If this fails, go to [Appendix A](#appendix-a-getting-your-catkin_ws-setup) to debug and fix it.
 4. [git](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04#how-to-install-git-with-apt) (any version fine)
     * test by running `git --version` in a terminal
 5. [V-REP](http://www.coppeliarobotics.com/downloads.html) (educational version, ≥3.3.2)
