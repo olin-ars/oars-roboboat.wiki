@@ -2,7 +2,7 @@
 
 Most of the information the boat needs to know to complete this challenge is concisely described as the location in space of various field elements. Those will be encoded as [tf](http://wiki.ros.org/tf) frames (coordinate systems) relative to which waypoints and locations can be 
 
-This isn't full implemented yet (see [#25](../issues/25)), but this wiki page describes what that will eventually look like.
+This isn't fully implemented yet (see [#25](../issues/25)), but this wiki page describes what that will eventually look like.
 
 ## tf tree
 tf frames are organized in a tree structure. I propose that our tf tree looks like this:
