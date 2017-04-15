@@ -13,6 +13,8 @@ The leftmost column is standard ROS stuff. After that, there is a "stable" versi
 
 To the right is all the transforms for the course, which are initialized manually and updated when proximity is close enough for useful sensor readings to be available.
 
+Also take a look at [ROS standard practices](http://www.ros.org/reps/rep-0105.html) to see how this fits in.
+
 
 ## Next steps
 We probably want to invent a file format to quickly edit, load, and save the 2D transformations for all of the field objects. This will hopefully make it easier to create and edit multiple layouts. As we define that format, we should start making a node to read that file, with the eventual intention of updating those positions as sensor data becomes available.
